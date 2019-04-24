@@ -9,3 +9,4 @@ Welcome to the DinoNuggetsGame wiki!
 * Coding Standards
 * Software Export Settings
 * Unity Checklist
+[Notes on Unity](https://github.com/Porkins97/DinoNuggetsGame/wiki/Notes-On-Unity)
