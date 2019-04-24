@@ -1,6 +1,6 @@
 Welcome to the DinoNuggetsGame wiki!
 
-* Setting and Story
+* [Setting and Story](https://github.com/Porkins97/DinoNuggetsGame/wiki/Setting-and-Story)
 * Ingredients & Recipes
 * Hats
 * Aesthetics
