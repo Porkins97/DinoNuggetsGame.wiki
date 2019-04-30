@@ -29,18 +29,19 @@ Add Sliced bread, cheese and tomato to the pot and cook for 5 seconds, transfer 
 Orange juice, milk, flour, fish, chicken and steak. :)
 
 # Assets Needed (_Itallic = model completed_):
-_- Cheese_
+- Cheese
 - Cut up Cheese
-_- Egg_
-_- Fish_
--Cut up Fish
-_- Milk_
-_- Tomato_
+- Egg
+- Fish
+- Cut up Fish
+- Milk
+- Tomato
 - Cut up Tomato
-_- Chicken_
+- Chicken
 - Bread
 - Cut up bread
 - Lettuce
 - Broccoli
 - Steak
+- Onion
 - Flour
