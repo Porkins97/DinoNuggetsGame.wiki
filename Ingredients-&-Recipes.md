@@ -1,4 +1,4 @@
-# **Ingredients  **
+# Ingredients  
 
 - Cheese  
 - Egg  
@@ -15,7 +15,7 @@
 - Flour
 
 # **Recipes:**
-###**Omelette**
+### **Omelette**
 Add eggs and milk to pot and for 5 seconds. 
 Chop up tomato and add to pot. Add cheese. Cook for 5 seconds.
 .
