@@ -12,6 +12,7 @@
 - Lettuce
 - Broccoli
 - Steak
+- Mushroom
 - Flour
 
 # **Recipes:**
@@ -27,6 +28,9 @@ Add Sliced bread, cheese and tomato to the pot and cook for 10 seconds, transfer
 
 ### **Dino Delight**
 Add orange juice, milk, and flour to the pot and cook for 10 seconds. Add fish, chicken and steak and cook for a further 10 seconds. 
+
+### **Pizza**
+Flour, Milk, Cheese, tomato, fish, mushroom, onion
 
 # Assets Needed (_Itallic = model completed_):
 - _Cheese_
@@ -46,3 +50,4 @@ Add orange juice, milk, and flour to the pot and cook for 10 seconds. Add fish, 
 - Steak
 - Onion
 - Flour
+- Mushroom
