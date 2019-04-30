@@ -28,16 +28,16 @@ Add Sliced bread, cheese and tomato to the pot and cook for 5 seconds, transfer 
 ### **Dino Delight**
 Orange juice, milk, flour, fish, chicken and steak. :)
 
-# Assets Needed:
-- Cheese
+# Assets Needed (_Itallic = model completed_):
+_- Cheese_
 - Cut up Cheese
-- Egg
-- Fish
+_- Egg_
+_- Fish_
 -Cut up Fish
-- Milk
-- Tomato
+_- Milk_
+_- Tomato_
 - Cut up Tomato
-- Chicken
+_- Chicken_
 - Bread
 - Cut up bread
 - Lettuce
