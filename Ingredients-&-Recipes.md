@@ -16,17 +16,17 @@
 
 # **Recipes:**
 ### **Omelette**
-Add eggs and milk to pot and for 5 seconds. 
-Chop up tomato and add to pot. Add cheese. Cook for 5 seconds.
-.
+Add eggs and milk to pot and for 10 seconds. 
+Chop up tomato and add to pot. Add cheese. Cook for 10 seconds.
+
 ### **Chicken Nuggets**
 Add Chicken, eggs and flour to pot and cook for 10 seconds and transfer to pan and fry for 5 seconds
-.
+
 ### **Grilled Cheese**
-Add Sliced bread, cheese and tomato to the pot and cook for 5 seconds, transfer to the pan and fry for 5 seconds.
-.
+Add Sliced bread, cheese and tomato to the pot and cook for 10 seconds, transfer to the pan and fry for 10 seconds.
+
 ### **Dino Delight**
-Orange juice, milk, flour, fish, chicken and steak. :)
+Add orange juice, milk, and flour to the pot and cook for 10 seconds. Add fish, chicken and steak and cook for a further 10 seconds. 
 
 # Assets Needed (_Itallic = model completed_):
 - _Cheese_
