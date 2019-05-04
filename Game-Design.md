@@ -1,8 +1,8 @@
-Player Movement:
-Player will move with the WASD keys (or controller), relative to the direction pressed. They will have clumsy ragdoll physics, move their arms to pick things up, chop up/stir ingredients. They also need to be able to get back up if they fall after slipping on a spill, or being shoved by another player.
+## Player Movement:
+Player will move with W-A-S-D on keyboard or the left joystick on a controller, relative to the direction pressed. They will have clumsy rag-doll physics, move their arms using the mouse or right joystick to pick things up, chop up and stir ingredients. Players can also press the space bar or the A button to get back up if they fall after slipping on a spill, or being shoved by another player.
 
-Player Interactions:
-Players will be able to carry items to different stations around the kitchen to complete their recipes. In addition they need to perform actions based on the ingredients, workstations and recipe requirements. They will also be able to grab each other and shove each other over.
+## Player Interactions:
+Players will need to search the kitchen for the correct ingredients and carry them to different stations around to complete the required steps of the recipe. These required steps include chopping ingredients, frying ingredients, boiling ingredients, and finally, placing the finished dish on a plate to be served. Players can also interact with each other by grabbing, pushing and pulling each other over to sabotage each others progress. 
 
-Player Progression:
-The first player to complete the designated recipe will be the winner of that round - best out of 3. 
+## Player Progression:
+The first player to complete the designated recipe and place it on a plate to be served will be the winner of that round. After winning a round, the players dinosaur will get to wear a randomised hat in the next round to reward them for their victory. To win the game, a player will need to win 2 of the 3 rounds. 
