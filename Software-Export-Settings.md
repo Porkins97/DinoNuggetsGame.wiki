@@ -1,5 +1,5 @@
-MAYA:
+### MAYA:
 Maya ASCII
 
-Photoshop:
+### Photoshop:
 RGB Colour Mode
