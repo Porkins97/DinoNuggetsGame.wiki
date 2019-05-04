@@ -32,17 +32,17 @@ Add orange juice, milk, and flour to the pot and cook for 10 seconds. Add fish, 
 ### **Pizza**
 Flour, Milk, Cheese, tomato, fish, mushroom, onion
 
-# Assets Needed (_Itallic = model completed_):
-- _Cheese_
+# Assets Needed:
+- Cheese
 - Cut up Cheese
-- _Egg_
-- _Fish_
+- Egg
+- Fish
 - Cut up Fish
-- _Milk_
-- _Orange Juice_
-- _Tomato_
+- Milk
+- Orange Juice
+- Tomato
 - Cut up Tomato
-- _Chicken_
+- Chicken
 - Bread
 - Cut up bread
 - Lettuce
