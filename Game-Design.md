@@ -1,7 +1,7 @@
 ## Player Movement:
 Player will move clumsy rag-doll physics by pressing the W-A-S-D on keyboard or the left joystick on a controller.
-To interact with items the player will move their arms using the mouse or right joysticks, and then click the left mouse button or press the right trigger to pick up, drop items. 
-Players can also press the space bar or the A button to get back up if they fall after slipping on a spill, or being shoved by another player.
+To interact with items the player will move their arms using the mouse or right joystick, and then click the left mouse button or press the right trigger to pick up and drop items. 
+Players can also press the space bar or the 'A' button to get back up if they fall after slipping on a spill, or being shoved over by another player.
 
 ## Player Interactions:
 Players will need to search the kitchen for the correct ingredients and carry them to different stations around to complete the required steps of the recipe. These required steps include chopping ingredients, frying ingredients, boiling ingredients, and finally, placing the finished dish on a plate to be served. 
