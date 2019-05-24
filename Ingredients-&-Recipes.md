@@ -30,8 +30,8 @@ Add Sliced bread, cheese and tomato to the pot and cook for 10 seconds, transfer
 Add orange juice, milk, and flour to the pot and cook for 10 seconds. Add fish, chicken and steak and cook for a further 10 seconds. 
 
 ### **Pizza**
-Flour, Milk, Cheese, tomato, fish, mushroom, onion
-
+Add Flour and Milk to the pot and cook for 10 seconds. Transfer to pan and add cheese, tomato, fish, mushroom, and onion and cook for 10 seconds.
+ 
 # Assets Needed:
 ### **Models and Textures:**
 - Cheese
@@ -87,3 +87,12 @@ Flour, Milk, Cheese, tomato, fish, mushroom, onion
 - Grilled Cheese Recipe Card
 - Dino Delight Recipe Card
 - Pizza Recipe Card
+- Countdown Timer
+- Omelette Pot Checklist
+- Chicken Nuggets Pot Checklist
+- Chicken Nuggets Pan Checklist
+- Grilled Cheese Pot Checklist
+- Grilled Cheese Pan Checklist
+- Dino Delight Pot Checklist
+- Pizza Pot Checklist
+- Pizza Pan Checklist
