@@ -3,5 +3,5 @@
 * Export all models as .fbx files before importing into Unity. 
 
 ### Photoshop:
-* RGB Colour Mode
-* PNG for UI or other high-res uses, JPEG for others
+* Make sure all files are set up in RGB Colour Mode
+* Save all images as .PNG for UI or other high-res uses, and .JPEG for others
