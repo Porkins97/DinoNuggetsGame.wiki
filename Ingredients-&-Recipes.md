@@ -82,12 +82,15 @@ Add Flour and Milk to the pot and cook for 10 seconds. Transfer to pan and add c
 - Flour
 - Mushroom
 ### **UI:**
+- Countdown Timer (for the round)
+- Countdown Timer (for cooking in the pot)
+- Countdown Timer (for cooking in the pan)
 - Omelette Recipe Card
 - Chicken Nuggets Recipe Card 
 - Grilled Cheese Recipe Card
 - Dino Delight Recipe Card
 - Pizza Recipe Card
-- Countdown Timer
+
 - Omelette Pot Checklist
 - Chicken Nuggets Pot Checklist
 - Chicken Nuggets Pan Checklist
