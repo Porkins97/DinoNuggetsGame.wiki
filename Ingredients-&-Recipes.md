@@ -33,6 +33,7 @@ Add orange juice, milk, and flour to the pot and cook for 10 seconds. Add fish, 
 Flour, Milk, Cheese, tomato, fish, mushroom, onion
 
 # Assets Needed:
+### **Models and Textures:**
 - Cheese
 - Cut up Cheese
 - Egg
@@ -51,3 +52,38 @@ Flour, Milk, Cheese, tomato, fish, mushroom, onion
 - Onion
 - Flour
 - Mushroom
+- Omelette
+- Chicken Nuggets
+- Grilled Cheese
+- Dino Delight (a bowl of gross looking soup)
+- Pizza
+### **2D Illustrations:**
+- Omelette
+- Chicken Nuggets
+- Grilled Cheese
+- Dino Delight
+- Pizza
+- Cheese
+- Cut up Cheese
+- Egg
+- Fish
+- Cut up Fish
+- Milk
+- Orange Juice
+- Tomato
+- Cut up Tomato
+- Chicken
+- Bread
+- Cut up bread
+- Lettuce
+- Broccoli
+- Steak
+- Onion
+- Flour
+- Mushroom
+### **UI:**
+- Omelette Recipe Card
+- Chicken Nuggets Recipe Card 
+- Grilled Cheese Recipe Card
+- Dino Delight Recipe Card
+- Pizza Recipe Card
