@@ -10,3 +10,4 @@ Welcome to the DinoNuggetsGame wiki!
 * [Software Export Settings](https://github.com/Porkins97/DinoNuggetsGame/wiki/Software-Export-Settings)
 * [Unity Checklist](https://github.com/Porkins97/DinoNuggetsGame/wiki/Unity-Checklist)
 * [Notes on Unity](https://github.com/Porkins97/DinoNuggetsGame/wiki/Notes-On-Unity)
+* [Post Mortem](https://github.com/Porkins97/DinoNuggetsGame/wiki/Post-Mortem)
