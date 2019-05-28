@@ -5,7 +5,7 @@
 -	Our production line – getting the models done early so they can be textured and then placed into unity and added to the game.
 
 ## What didn’t go so well?
--	Due to improperly exporting our Maya files we were unable to load our unity test scene and had to rebuild the scene.
+-	Due to improperly exporting our Maya files we were unable to load our unity test scene right before we were due to play test resulting in us having to rebuild the scene.
 -	We didn’t get multiplayer working this semester. 
 
 ## What would you do differently next time?
