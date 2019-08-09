@@ -13,12 +13,12 @@ Each additional player will have their own coloured dinosaur (blue, orange, gree
 
 
 
-### Kitchen Aesthetic - Retro Diner Level
+### Level Design - Retro Diner
 Mood Board:
 
 ![](https://trello-attachments.s3.amazonaws.com/5ca2d8ad73e69a51e67902e8/5ca31e6debc88d51a45cc83d/693ba8edbfef7ce5d876716f5e40bb6f/mood_board.jpg) 
 
-### Kitchen Aesthetic - Outdoor Kitchen Level
+### Level Design - Outdoor Kitchen
 Mood Board:
 
 ![](https://trello-attachments.s3.amazonaws.com/5ca2d8ad73e69a51e67902e8/5d42b3dfac734381d4802bb6/ab44c4ed8e12482e78f4cac9534e531a/moodboard_environmentassets.png)
