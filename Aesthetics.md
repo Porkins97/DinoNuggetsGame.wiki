@@ -4,7 +4,7 @@ Player:
 
 ![](https://trello-attachments.s3.amazonaws.com/5ca2d8ad73e69a51e67902e8/5d3e7ef663bfa179f5c75f23/8c9a077e2566a6f2657440a192d5a2e8/yhomBz8w.jpeg)
 
-Each additional player will have their own coloured dinosaur (red, blue, orange, green)
+Each additional player will have their own coloured dinosaur (blue, orange, green, red)
 
 ![](https://trello-attachments.s3.amazonaws.com/5ca2d8ad73e69a51e67902e8/5d3e7ef663bfa179f5c75f23/ad283a5df2ad654f924a5328224b17c3/NhEWxPFQ.jpeg)
 ![](https://trello-attachments.s3.amazonaws.com/5ca2d8ad73e69a51e67902e8/5d3e7ef663bfa179f5c75f23/9e1e6d7b0c8ba51dd4bff15707cafbaa/MaQ4KfBw.jpeg)
@@ -13,6 +13,17 @@ Each additional player will have their own coloured dinosaur (red, blue, orange,
 
 
 
-### Kitchen Aesthetic - Retro Diner
+### Kitchen Aesthetic - Retro Diner Level
 Mood Board:
+
 ![](https://trello-attachments.s3.amazonaws.com/5ca2d8ad73e69a51e67902e8/5ca31e6debc88d51a45cc83d/693ba8edbfef7ce5d876716f5e40bb6f/mood_board.jpg) 
+
+### Kitchen Aesthetic - Outdoor Kitchen Level
+Mood Board:
+
+![](https://trello-attachments.s3.amazonaws.com/5ca2d8ad73e69a51e67902e8/5d42b3dfac734381d4802bb6/ab44c4ed8e12482e78f4cac9534e531a/moodboard_environmentassets.png)
+
+Level Concept Art:
+
+![](https://trello-attachments.s3.amazonaws.com/5d3e7ef663bfa179f5c75f23/400x291/9ecdb236ce41180498f5ba3939d57b4b/concept_art_foliage.psd.jpg)
+![](https://trello-attachments.s3.amazonaws.com/5d3e7ef663bfa179f5c75f23/805x586/468d014df9a1b6e84e1b4ef7665cdbed/Concept_Jungle_Rocks.jpg)
