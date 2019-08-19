@@ -1,6 +1,6 @@
 ### MAYA:
 * Save all projects as Maya ASCII files.
-* Export all models as .fbx files before importing into Unity. 
+* Unwrap and then export all models as .fbx files before importing into Unity. 
 
 ### Photoshop:
 * Make sure all files are set up in RGB Colour Mode
