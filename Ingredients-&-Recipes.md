@@ -25,6 +25,7 @@ Add Chicken, eggs and flour to pot and cook for 10 seconds and transfer to pan a
 
 ### **Grilled Cheese**
 Add Sliced bread, cheese and tomato to the pot and cook for 10 seconds, transfer to the pan and fry for 10 seconds.
+![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/1116x749/64a2ae09aba2df4948ef9268cd7e478e/Capture.PNG.png)
 
 ### **Dino Delight**
 Add orange juice, milk, and flour to the pot and cook for 10 seconds. Add fish, chicken and steak and cook for a further 10 seconds. 
