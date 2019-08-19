@@ -1,5 +1,8 @@
 ### For Ingredients:
-Ingredient_ObjName_Version
+For Ingredient_ObjName_Version
+
+### For Completed Dishes
+Meal_Obj_Version
 
 ### For Kitchen Props:
 Kitchen_ObjName_Version
@@ -9,9 +12,7 @@ Hat_ObjName_Version#
 
 ### For 2D Work:
 ObjName_ArtType_Version
-
-### For UI:
-UI_ObjName_Version
+(ArtType = UI, Texture, Marketing)
 
 ### For Animations:
 Animation_Name_Version
