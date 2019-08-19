@@ -4,7 +4,7 @@ To interact with items the player will move their arms using the mouse or right 
 Players can also press the space bar or the 'A' button to get back up if they fall after slipping on a spill, or being shoved over by another player.
 
 ## Game Initiation:
-At the start of each round, a recipe is chosen and shown as a recipe card to both players on screen for a few seconds. The recipe card will summarise the steps needed to create the recipe, and also give a brief explanation of the controls (e.g take the onion to the chopping station and hit it with the knife to cut it up). As rounds progress the recipes get harder to complete, the level have more obstacles to walk around, and the correct ingredients may spawn less frequently.
+At the start of each round, a recipe is chosen and shown as a recipe card to both players on screen for a few seconds. The recipe card will summarize the steps needed to create the recipe, and also give a brief explanation of the controls (e.g take the onion to the chopping station and hit it with the knife to cut it up). Once the game begins, UI will show each player a checklist of ingredients to help them to complete the dish. As rounds progress the recipes get harder to complete, and the correct ingredients may spawn less frequently.
 
 ## Player Interactions:
 Players will need to search the kitchen for the correct ingredients and carry them to different stations around the kitchen to complete the required steps of the recipe. These required steps include chopping ingredients, frying ingredients, boiling ingredients, and finally, placing the finished dish on a plate to be served. 
