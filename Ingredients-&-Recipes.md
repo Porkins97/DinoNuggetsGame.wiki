@@ -22,6 +22,8 @@ Chop up tomato and add to pot. Add cheese. Cook for 10 seconds.
 
 ### **Chicken Nuggets**
 Add Chicken, eggs and flour to pot and cook for 10 seconds and transfer to pan and fry for 5 seconds
+![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/879x564/49abc2ef7956af86756903470c720eb3/Capture.PNG.png)
+
 
 ### **Grilled Cheese**
 Add Sliced bread, cheese and tomato to the pot and cook for 10 seconds, transfer to the pan and fry for 10 seconds.
@@ -29,7 +31,6 @@ Add Sliced bread, cheese and tomato to the pot and cook for 10 seconds, transfer
 
 ### **Dino Delight**
 Add orange juice, milk, and flour to the pot and cook for 10 seconds. Add fish, chicken and steak and cook for a further 10 seconds. 
-![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/879x564/49abc2ef7956af86756903470c720eb3/Capture.PNG.png)
 
 ### **Pizza**
 Add Flour and Milk to the pot and cook for 10 seconds. Transfer to pan and add cheese, tomato, fish, mushroom, and onion and cook for 10 seconds.
