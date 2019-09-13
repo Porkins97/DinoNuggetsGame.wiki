@@ -3,8 +3,11 @@
 
 * Save all projects you are working on as Maya ASCII files.
 * If there are multiple objects in the file, combine the objects.
-* Before exporting delete object history (edit > delete by type > history)
-* Unwrap, apply textures and then export all models as .fbx files before importing into Unity. 
+* Check that the pivot point of the object is at the bottom (hold 'D' and re-position the pivot point)
+* Delete object history (edit > delete by type > history)
+* Unwrap, apply textures and then export the the models as .fbx files before importing into Unity. 
+* Keep a copy of the maya file in the 'Dinosaur Nuggets Assets' folder
+* Place the export in the 'FBX Files' folder
 
 ### Photoshop:
 * Make sure all files are set up in RGB Colour Mode
