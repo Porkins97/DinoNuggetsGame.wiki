@@ -6,6 +6,7 @@
 * Check that the pivot point of the object is at the bottom (hold 'D' and re-position the pivot point)
 * Delete object history (edit > delete by type > history)
 * Unwrap, apply textures and then export the the models as .fbx files before importing into Unity. 
+* Take a screenshot of the object next to the finished unwrap and upload this to the Rendered Images folder so we can keep track of what still needs to be unwrapped
 * Keep a copy of the maya file in the 'Dinosaur Nuggets Assets' folder
 * Place the export in the 'FBX Files' folder
 
