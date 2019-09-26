@@ -10,6 +10,13 @@
 * Keep a copy of the maya file in the 'Dinosaur Nuggets Assets' folder
 * Place the export in the 'FBX Files' folder
 
+### Animaions
+* select the modeling the outliner
+* windows > General Editor > Namespace Editor
+* select the namespace
+* delete > root
+* Then export the animation
+
 ### Photoshop:
 * Make sure all files are set up in RGB Colour Mode
 * Save all images as .PNG for UI or other high-res uses, and .JPEG for others
