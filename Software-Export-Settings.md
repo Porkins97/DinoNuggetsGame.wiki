@@ -10,7 +10,7 @@
 * Keep a copy of the maya file in the 'Dinosaur Nuggets Assets' folder
 * Place the export in the 'FBX Files' folder
 
-### Animaions
+### Animations
 * select the modeling the outliner
 * windows > General Editor > Namespace Editor
 * select the namespace
