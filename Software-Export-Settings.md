@@ -11,11 +11,11 @@
 * Place the export in the 'FBX Files' folder
 
 ### Animations
-* select the modeling the outliner
-* windows > General Editor > Namespace Editor
-* select the namespace
-* delete > root
-* Then export the animation
+* Select the model/rig in the outliner
+* Windows > General Editors > Namespace Editor
+* Select the namespace
+* Delete > Merge with Root
+* Select the model/rig and export as an .FBX (Be sure to check the the animations are baked)
 
 ### Photoshop:
 * Make sure all files are set up in RGB Colour Mode
