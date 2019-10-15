@@ -21,23 +21,37 @@
 
 # **Recipes:**
 ### **Omelette**
-Add eggs and milk to pot and for 10 seconds. 
-Chop up tomato and add to pot. Add cheese. Cook for 10 seconds.
+Egg + Milk + Tomato + Cheese
+
+![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/564x359/b15405f10341b66a99f9bd19d3ea27af/omlette.PNG.png)
 
 ### **Chicken Nuggets**
-Add Chicken, eggs and flour to pot and cook for 10 seconds and transfer to pan and fry for 5 seconds
-![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/879x564/49abc2ef7956af86756903470c720eb3/Capture.PNG.png)
+Chicken + Egg + Flour + Sliced Bread
 
+![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/664x391/1e4a49b4b6f32deb3cef6b6b8615b387/nuggs.PNG.png)
 
 ### **Grilled Cheese**
-Add Sliced bread, cheese and tomato to the pot and cook for 10 seconds, transfer to the pan and fry for 10 seconds.
-![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/1116x749/64a2ae09aba2df4948ef9268cd7e478e/Capture.PNG.png)
+Sliced Bread + Cheese + Sliced Tomato
+
+![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/696x404/a648048e3fe00782b0ec27112a699aa4/cheese.PNG.png)
 
 ### **Soup**
--
+Milk + Tomato + Steak + Sliced Fish + Chicken
+
+![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/652x459/09e0d79820d87caf153cc419b191de7c/soup.PNG.png)
 
 ### **Pizza**
-Add flour, milk, cheese, tomato and fish. 
+Flour + Milk + Cheese + Tomato + Fish. 
+
+![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/670x453/55e3742327c6c2ab97e997a5818d7a4c/pizza.PNG.png)
+
+### **Cupcake**
+Flour + Milk + Egg + Sugar + Strawberry
+
+![](https://trello-attachments.s3.amazonaws.com/5d4d5fd253c78c542ce70c78/706x450/f9147980547a2f5881c3a54702ec80e7/cupcake.PNG.png)
+
+### **Strawberry Pie**
+Sliced Bread + Sugar + Egg + Milk + Strawberry
  
 # Assets Needed:
 ### **Models and Textures:**
@@ -64,7 +78,7 @@ Add flour, milk, cheese, tomato and fish.
 - Grilled Cheese
 - Dino Delight (a bowl of gross looking soup)
 - Pizza
-### **2D Illustrations:**
+### **2D Illustrations/UI:**
 - Omelette
 - Chicken Nuggets
 - Grilled Cheese
