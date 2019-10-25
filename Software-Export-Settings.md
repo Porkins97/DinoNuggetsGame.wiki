@@ -22,6 +22,12 @@
 * Bake the Animation, set it to Binary, and use FBX version 2014/15
 * Choose your export location, set the name and export
 
-### Photoshop:
+### Photoshop/Illustrator for Digital Use:
 * Make sure all files are set up in RGB Colour Mode
 * Save all images as .PNG for UI or other high-res uses, and .JPEG for others
+
+### Photoshop/Illustrator/Indesign for Printing purposes:
+* Set the image resolution to 300dpi
+* Make sure the file is set up in CMYK colour mode
+* Convert any text to outlines before exporting
+* Export files as .pdf
