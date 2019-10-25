@@ -1,4 +1,4 @@
-### MAYA:
+### MAYA 3D MODELS:
 * Please model using meters for scale. (Our main Dino character is roughly 2 meters high) To do this: Go to Windows > Settings/Preferences > Preferences > Settings and check that the working units is set to meters. After this, if you create a cube with a scale of 1 it will be 1x1m and can be used as a reference for scale. 
 
 * Save all projects you are working on as Maya ASCII files.
@@ -15,7 +15,12 @@
 * Windows > General Editors > Namespace Editor
 * Select the namespace
 * Delete > Merge with Root
-* Select the model/rig and export as an .FBX (Be sure to check the the animations are baked)
+* Select the model/rig and go to File > Game Exporter
+* Select the Animation Clips tab
+* Add a clip and name it
+* Select to "save clip to single file"
+* Bake the Animation, set it to Binary, and use FBX version 2014/15
+* Choose your export location, set the name and export
 
 ### Photoshop:
 * Make sure all files are set up in RGB Colour Mode
