@@ -1,3 +1,4 @@
+# Semester 1 
 ## What went well?
 -	Communication and cooperation went extremely well
 -	We all worked to complete the tasks from our weekly scrums
@@ -11,3 +12,5 @@
 
 ## What would you do differently next time?
 -	Properly exporting Maya files as .FBX’s as we make them.
+
+# Semester 2
