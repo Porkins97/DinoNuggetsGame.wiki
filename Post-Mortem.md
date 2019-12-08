@@ -22,6 +22,7 @@
 -	The group showed a lot of dedication to actually creating a game, and not just completing an assignment – You can see this in all the time and effort everybody put into the project.
 -	Code creation and management went well. New features were first implemented into test scenes so they would not create any major issues with the final levels of the main build.
 -	We managed our assets really well, the repositories on GitHub were organised really well with separate folders for rigs, animations, models, textures, etc. It made it easy to navigate and find what you needed.
+-	We did really well with the marketing – we have people following the games progress on Facebook where we linked our blog posts and promoted the event. We also had a lot of promotional materials for the event such as signs, stickers, and business cards.
 
 ## Things that went wrong:
 -	In terms of pushing things to the GitHub repositories, we had a few issues resulting in Maya animation files being wiped and code being re-written so that it no longer would work. 
